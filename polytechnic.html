@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polytechnic Grading</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="grading-card">
+        <p class="eyebrow">Polytechnic</p>
+        <h1>Check your CGPA</h1>
+
+        <section class="level-section">
+            <label for="polytechnicInput">Your CGPA (out of 4.00)</label>
+            <input id="polytechnicInput" type="number" min="0" max="4" step="0.01" placeholder="Enter your CGPA">
+            <small>Enter a CGPA from 0.00 to 4.00.</small>
+            <div id="polytechnicDisplay" class="result" aria-live="polite"></div>
+            <button type="button" onclick="polytechnic()">Check CGPA</button>
+        </section>
+
+        <a class="back-link" href="index.html">Back to all levels</a>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
