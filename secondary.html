@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secondary School Grading</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="grading-card">
+        <p class="eyebrow">Secondary school</p>
+        <h1>Check your score</h1>
+
+        <section class="level-section">
+            <label for="secondaryInput">Your score</label>
+            <input id="secondaryInput" type="number" min="0" max="100" placeholder="Enter your score">
+            <small>Enter a score from 0 to 100.</small>
+            <div id="secondaryDisplay" class="result" aria-live="polite"></div>
+            <button type="button" onclick="secondary()">Check score</button>
+        </section>
+
+        <a class="back-link" href="index.html">Back to all levels</a>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
