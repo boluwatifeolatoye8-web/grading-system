@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Grading</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="grading-card">
+        <p class="eyebrow">University</p>
+        <h1>Check your CGPA</h1>
+
+        <section class="level-section">
+            <label for="universityInput">Your CGPA (out of 5.00)</label>
+            <input id="universityInput" type="number" min="0" max="5" step="0.01" placeholder="Enter your CGPA">
+            <small>Enter a CGPA from 0.00 to 5.00.</small>
+            <div id="universityDisplay" class="result" aria-live="polite"></div>
+            <button type="button" onclick="University()">Check CGPA</button>
+        </section>
+
+        <a class="back-link" href="index.html">Back to all levels</a>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
