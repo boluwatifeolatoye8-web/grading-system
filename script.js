@@ -7,8 +7,8 @@ function secondary() {
         return;
     }
 
-    const input = Number(value);
-    if (input < 0 || input > 100) {
+    const input =Number(value);
+    if ( value.trim() === "" || Number.isNaN(input) ||input < 0 || input > 100 ) {
         displayArea.innerHTML = "<p>Invalid score. Enter 0 to 100.</p>";
     } else if (input >= 70) {
         displayArea.innerHTML = "<p>Excellent 😍</p>";
@@ -33,7 +33,7 @@ function polytechnic() {
     }
 
     const input = Number(value);
-    if (input < 0 || input > 4) {
+    if ( value.trim() === "" ||  Number.isNaN(input)||input < 0 || input > 4) {
         displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 4.00.</p>";
     } else if (input >= 3.5) {
         displayArea.innerHTML = "<p>Distinction 😍</p>";
@@ -57,10 +57,17 @@ function University() {
         return;
     }
 
+    // const input =Number(value);
     const input = Number(value);
-    if (input < 0 || input > 5) {
-        displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
-    } else if (input >= 4.5) {
+
+if (value.trim() === "" || Number.isNaN(input) || input < 0 || input > 5) {
+    displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
+} else if (input >= 4.5) {
+    // ... rest of your conditions
+
+    // if ( value.trim() === "" ||  Number.isNaN(input)||input < 0 || input > 5  ) {
+    //     displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
+    // } else if (input >= 4.5) {
         displayArea.innerHTML = "<p>First Class 😍</p>";
     } else if (input >= 3.5) {
         displayArea.innerHTML = "<p>Second Class Upper 😊</p>";
