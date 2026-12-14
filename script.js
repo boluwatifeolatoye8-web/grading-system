@@ -8,7 +8,7 @@ function secondary() {
     }
 
     const input =Number(value);
-    if ( value.trim() === "" || Number.isNaN(input) ||input < 0 || input > 100 ) {
+    if ( Number.isNaN(input) ||input < 0 || input > 100 ) {
         displayArea.innerHTML = "<p>Invalid score. Enter 0 to 100.</p>";
     } else if (input >= 70) {
         displayArea.innerHTML = "<p>Excellent 😍</p>";
@@ -27,14 +27,14 @@ function polytechnic() {
     const value = document.getElementById("polytechnicInput").value;
     const displayArea = document.getElementById("polytechnicDisplay");
 
-    if (value === "") {
+    if (value.trim() === "") {
         displayArea.innerHTML = "<p>Please enter your CGPA.</p>";
         return;
     }
 
     const input = Number(value);
-    if ( value.trim() === "" ||  Number.isNaN(input)||input < 0 || input > 4) {
-        displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 4.00.</p>";
+    if (!/^[0-4]\.\d{2}$/.test(value) || Number.isNaN(input) || input < 0 || input > 4) {
+        displayArea.innerHTML = "<p>Invalid CGPA. Enter exactly three digits, like 2.50, from 0.00 to 4.00.</p>";
     } else if (input >= 3.5) {
         displayArea.innerHTML = "<p>Distinction 😍</p>";
     } else if (input >= 3) {
@@ -57,17 +57,11 @@ function University() {
         return;
     }
 
-    // const input =Number(value);
     const input = Number(value);
 
-if (value.trim() === "" || Number.isNaN(input) || input < 0 || input > 5) {
-    displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
-} else if (input >= 4.5) {
-    // ... rest of your conditions
-
-    // if ( value.trim() === "" ||  Number.isNaN(input)||input < 0 || input > 5  ) {
-    //     displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
-    // } else if (input >= 4.5) {
+    if (Number.isNaN(input) || input < 0 || input > 5) {
+        displayArea.innerHTML = "<p>Invalid CGPA. Enter 0.00 to 5.00.</p>";
+    } else if (input >= 4.5) {
         displayArea.innerHTML = "<p>First Class 😍</p>";
     } else if (input >= 3.5) {
         displayArea.innerHTML = "<p>Second Class Upper 😊</p>";
