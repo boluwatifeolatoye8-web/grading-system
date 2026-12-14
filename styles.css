@@ -53,6 +53,11 @@ h1 {
     letter-spacing: -0.04em;
 }
 
+.cgpa-heading,
+.score-heading {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
 .intro {
     max-width: 590px;
     margin: 16px 0 30px;
