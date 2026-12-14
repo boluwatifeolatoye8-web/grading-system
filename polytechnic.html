@@ -9,12 +9,12 @@
 <body>
     <main class="grading-card">
         <p class="eyebrow">Polytechnic</p>
-        <h1>Check your CGPA</h1>
+        <h1 class="cgpa-heading">Check your CGPA</h1>
 
         <section class="level-section">
             <label for="polytechnicInput">Your CGPA (out of 4.00)</label>
-            <input id="polytechnicInput" type="number" min="0" max="4" step="0.01" placeholder="Enter your CGPA">
-            <small>Enter a CGPA from 0.00 to 4.00.</small>
+            <input id="polytechnicInput" type="text" inputmode="decimal" maxlength="4" placeholder="e.g. 2.50">
+            <small>Enter exactly three digits in the format 0.00 to 4.00.</small>
             <div id="polytechnicDisplay" class="result" aria-live="polite"></div>
             <button type="button" onclick="polytechnic()">Check CGPA</button>
         </section>
